@@ -1,6 +1,6 @@
 """
 Unit Tests for TLS Assessment Scanner.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import unittest

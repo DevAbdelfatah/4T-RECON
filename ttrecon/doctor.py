@@ -1,6 +1,6 @@
 """
 Doctor Diagnostics Command for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Verifies local environment, Python runtime, standard library features,
 database writability, and optional packages without touching external targets.

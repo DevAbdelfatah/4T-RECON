@@ -1,6 +1,6 @@
 """
 Main Command Line Interface (CLI) for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 CLI command: 4trecon
 Supported commands:

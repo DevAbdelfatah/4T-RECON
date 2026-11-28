@@ -1,6 +1,6 @@
 """
 Unit Tests for Report Generation (HTML, JSON, CSV).
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import json
@@ -32,7 +32,7 @@ class TestReports(unittest.TestCase):
     def test_html_report_escapes_xss_and_contains_attribution(self):
         html_out = generate_html_report(self.scan)
         # Check mandatory attribution
-        self.assertIn("ABDELFATAH ABDELHAMED - DEBO", html_out)
+        self.assertIn("ABDELFATTAH ABDELHAMED - DEBO", html_out)
         self.assertIn("4T-RECON", html_out)
 
         # Check that HTML special characters are escaped
@@ -43,7 +43,7 @@ class TestReports(unittest.TestCase):
     def test_json_report_structure(self):
         json_out = export_json_report(self.scan)
         data = json.loads(json_out)
-        self.assertEqual(data["programmer"], "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO")
+        self.assertEqual(data["programmer"], "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO")
         self.assertEqual(data["target"], "example.com")
         self.assertEqual(len(data["findings"]), 1)
         self.assertEqual(data["findings"][0]["severity"], "High")
@@ -51,7 +51,7 @@ class TestReports(unittest.TestCase):
     def test_csv_report_structure(self):
         csv_out = export_csv_report(self.scan)
         self.assertIn("Finding_ID,Severity,Title,Category,Asset", csv_out)
-        self.assertIn("ABDELFATAH ABDELHAMED - DEBO", csv_out)
+        self.assertIn("ABDELFATTAH ABDELHAMED - DEBO", csv_out)
         self.assertIn("TEST-HTML-INJECTION", csv_out)
 
 

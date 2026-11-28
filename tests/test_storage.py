@@ -1,6 +1,6 @@
 """
 Unit Tests for SQLite Storage and Change Detection Diff Engine.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import unittest

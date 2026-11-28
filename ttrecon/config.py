@@ -1,6 +1,6 @@
 """
 Configuration Manager for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import json
@@ -11,7 +11,7 @@ from typing import Any
 DEFAULT_CONFIG: dict[str, Any] = {
     "project_name": "4T-RECON",
     "version": "1.0.0",
-    "programmer": "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO",
+    "programmer": "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO",
     "database_path": "4trecon.db",
     "safety": {
         "require_authorization": True,

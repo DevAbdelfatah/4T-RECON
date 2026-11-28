@@ -1,6 +1,6 @@
 """
 Terminal Banner and Branding for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import os
@@ -26,7 +26,7 @@ BANNER_TEXT = r"""
        ╚═╝   ╚═╝       ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝
 """
 
-ATTRIBUTION = "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO"
+ATTRIBUTION = "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO"
 TAGLINE = "Defensive Attack Surface Intelligence & Security Audit Engine"
 VERSION = "v1.0.0"
 

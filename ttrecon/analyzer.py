@@ -1,6 +1,6 @@
 """
 Module F: Risk Analysis Engine.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Provides deterministic, reproducible risk classification and metrics computation.
 Severity Levels: Critical, High, Medium, Low, Informational.
