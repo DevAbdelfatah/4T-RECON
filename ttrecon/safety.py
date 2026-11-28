@@ -1,6 +1,6 @@
 """
 Safety and Network Protection Guardrails for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Enforces strict defense-in-depth safety controls:
 - Explicit user authorization validation
@@ -47,7 +47,7 @@ def verify_authorization(authorized: bool, target: str) -> None:
             f"Authorization required: Network assessment of '{target}' aborted.\n"
             f"You must confirm explicit authorization using '--i-have-authorization' (or '-y').\n"
             f"4T-RECON is strictly for systems you own or have explicit written permission to assess.\n"
-            f"[PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO]"
+            f"[PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO]"
         )
 
 

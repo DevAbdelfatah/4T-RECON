@@ -1,6 +1,6 @@
 """
 Self-Test Verification Engine for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Executes non-destructive offline unit and integration checks against safe fixtures.
 Validates safety guardrails, SSRF defense, risk engine, database, and reports.
@@ -136,11 +136,11 @@ def run_selftest() -> tuple[bool, list[tuple[str, bool, str]]]:
             findings=[findings[0]],
         )
         html_doc = generate_html_report(scan_mock)
-        assert "ABDELFATAH ABDELHAMED - DEBO" in html_doc
+        assert "ABDELFATTAH ABDELHAMED - DEBO" in html_doc
         assert "4T-RECON" in html_doc
 
         json_doc = export_json_report(scan_mock)
-        assert "ABDELFATAH ABDELHAMED - DEBO" in json_doc
+        assert "ABDELFATTAH ABDELHAMED - DEBO" in json_doc
 
         csv_doc = export_csv_report(scan_mock)
         assert "Finding_ID" in csv_doc

@@ -1,6 +1,6 @@
 """
 HTML Report Generator for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Produces self-contained, responsive, offline-ready security assessment reports.
 Strictly escapes untrusted input to defend against stored XSS in report viewers.

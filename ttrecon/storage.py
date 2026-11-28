@@ -1,6 +1,6 @@
 """
 Module G: Local History and Change Detection using SQLite.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Persists scans, findings, and technical observations locally.
 Provides automated diffing and change detection across time for target assets.

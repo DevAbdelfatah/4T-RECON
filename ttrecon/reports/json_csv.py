@@ -1,6 +1,6 @@
 """
 JSON and CSV Report Exporters for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import csv
@@ -16,7 +16,7 @@ def export_json_report(scan: ScanResult, output_path: str | None = None) -> str:
     """Export complete scan result to structured JSON."""
     data = scan.to_dict()
     # Ensure attribution is prominently in root metadata
-    data["programmer"] = "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO"
+    data["programmer"] = "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO"
     data["project_name"] = "4T-RECON"
     data["scanner_version"] = scan.scanner_version
     data["disclaimer"] = (
@@ -72,7 +72,7 @@ def export_csv_report(scan: ScanResult, output_path: str | None = None) -> str:
                 "Verification_Status": f.verification_status,
                 "Timestamp": f.timestamp,
                 "Target": scan.target,
-                "Programmer": "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO",
+                "Programmer": "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO",
             }
         )
 

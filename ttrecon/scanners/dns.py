@@ -1,6 +1,6 @@
 """
 Module A: DNS Reconnaissance and Email Security Configuration Analyzer.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import socket

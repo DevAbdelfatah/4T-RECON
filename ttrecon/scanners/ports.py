@@ -1,6 +1,6 @@
 """
 Module E: Limited TCP Service Checks.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Conducts opt-in, non-stealth, connection-level checks on a small set of TCP ports.
 Reports factual socket observations (e.g. TCP SYN/ACK connection established)

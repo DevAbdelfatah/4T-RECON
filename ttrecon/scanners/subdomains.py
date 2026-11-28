@@ -1,6 +1,6 @@
 """
 Module D: Passive Subdomain Intelligence via Public Certificate Transparency.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Queries public Certificate Transparency (CT) logs via crt.sh without brute forcing.
 Deduplicates and normalizes hostnames.
@@ -38,7 +38,7 @@ def run_subdomain_discovery(
     req = urllib.request.Request(
         query_url,
         headers={
-            "User-Agent": "4T-RECON/1.0.0 (+Defensive Passive CT Intelligence by ABDELFATAH ABDELHAMED - DEBO)",
+            "User-Agent": "4T-RECON/1.0.0 (+Defensive Passive CT Intelligence by ABDELFATTAH ABDELHAMED - DEBO)",
             "Accept": "application/json",
         }
     )

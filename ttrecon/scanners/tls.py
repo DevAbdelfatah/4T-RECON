@@ -1,6 +1,6 @@
 """
 Module B: TLS and Certificate Assessment.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Conducts real TLS connections with certificate verification enabled.
 Analyzes protocol negotiation, expiration, cipher security, and trust chains.

@@ -1,6 +1,6 @@
 """
 Module C: HTTP Security Configuration Audit.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 Inspects HTTP response headers, cookie flags, and transport policies.
 Enforces bounded timeouts and response limits.
@@ -70,7 +70,7 @@ def run_http_audit(
     req = urllib.request.Request(
         base_url,
         headers={
-            "User-Agent": "4T-RECON/1.0.0 (+Defensive Security Audit by ABDELFATAH ABDELHAMED - DEBO)",
+            "User-Agent": "4T-RECON/1.0.0 (+Defensive Security Audit by ABDELFATTAH ABDELHAMED - DEBO)",
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Encoding": "identity",
         },
