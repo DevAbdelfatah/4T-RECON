@@ -55,7 +55,7 @@ def display_banner(quiet: bool = False) -> None:
         meta_text = Text()
         meta_text.append(f"  {TAGLINE}\n", style="bold white")
         meta_text.append(f"  Version: {VERSION} | License: MIT\n", style="bright_black")
-        meta_text.append(f"  ★ {ATTRIBUTION} ★", style="bold yellow on blue")
+        meta_text.append(f"  * {ATTRIBUTION} *", style="bold yellow on blue")
 
         console.print(banner_styled)
         console.print(meta_text)
@@ -69,5 +69,5 @@ def display_banner(quiet: bool = False) -> None:
         BOLD = "\033[1m"
         print(f"{CYAN}{BANNER_TEXT}{RESET}")
         print(f"  {BOLD}{TAGLINE}{RESET} ({VERSION})")
-        print(f"  {BLUE_BG}{YELLOW} ★ {ATTRIBUTION} ★ {RESET}")
+        print(f"  {BLUE_BG}{YELLOW} * {ATTRIBUTION} * {RESET}")
         print(f"  {CYAN}{'─' * 68}{RESET}\n")

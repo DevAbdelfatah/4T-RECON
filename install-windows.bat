@@ -30,8 +30,8 @@ python -m pip install --upgrade pip setuptools wheel
 python -m pip install -e .[dev]
 
 echo ================================================================
-echo [✓] 4T-RECON installed successfully!
-echo [✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
+echo [OK] 4T-RECON installed successfully!
+echo [OK] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 echo ================================================================
 echo.
 echo Run:

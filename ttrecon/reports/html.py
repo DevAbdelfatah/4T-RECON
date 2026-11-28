@@ -50,7 +50,7 @@ def generate_html_report(scan: ScanResult, output_path: str | None = None) -> st
             """
             <div style="background:#1e293b; padding:24px; border-radius:8px; border:1px solid #334155; text-align:center;">
                 <p style="color:#10b981; font-weight:600; font-size:16px; margin:0;">
-                    ✓ No security risks or anomalies observed for this target asset.
+                    OK No security risks or anomalies observed for this target asset.
                 </p>
             </div>
             """
@@ -204,7 +204,7 @@ def generate_html_report(scan: ScanResult, output_path: str | None = None) -> st
                         Defensive Cybersecurity & Attack Surface Intelligence Report
                     </p>
                     <div class="attribution-banner">
-                        ★ {escape_txt(scan.programmer)} ★
+                        * {escape_txt(scan.programmer)} *
                     </div>
                 </div>
                 <div style="text-align:right; font-size:13px; color:#cbd5e1;">

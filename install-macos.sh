@@ -36,8 +36,8 @@ pip install -e '.[dev]'
 chmod +x 4trecon
 
 echo -e "${GREEN}================================================================${NC}"
-echo -e "${GREEN}[✓] 4T-RECON successfully installed on macOS!${NC}"
-echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
+echo -e "${GREEN}[OK] 4T-RECON successfully installed on macOS!${NC}"
+echo -e "${GREEN}[OK] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
 echo -e "${GREEN}================================================================${NC}"
 echo -e "Activate anytime with: ${CYAN}source ${VENV_DIR}/bin/activate${NC}"
 echo -e "Then run: ${CYAN}4trecon --version${NC}"

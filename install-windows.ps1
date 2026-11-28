@@ -34,8 +34,8 @@ Write-Host "[*] Upgrading pip and installing dependencies..." -ForegroundColor Y
 & python -m pip install -e ".[dev]"
 
 Write-Host "================================================================" -ForegroundColor Green
-Write-Host "[✓] 4T-RECON Successfully Installed on Windows!" -ForegroundColor Green
-Write-Host "[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO" -ForegroundColor Green
+Write-Host "[OK] 4T-RECON Successfully Installed on Windows!" -ForegroundColor Green
+Write-Host "[OK] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO" -ForegroundColor Green
 Write-Host "================================================================" -ForegroundColor Green
 Write-Host ""
 Write-Host "To activate the environment:" -ForegroundColor Cyan

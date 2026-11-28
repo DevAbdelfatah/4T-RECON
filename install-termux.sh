@@ -29,8 +29,8 @@ pip install -e '.[dev]' || pip install -r requirements.txt
 chmod +x 4trecon
 
 echo -e "${GREEN}================================================================${NC}"
-echo -e "${GREEN}[✓] 4T-RECON Installed on Termux!${NC}"
-echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
+echo -e "${GREEN}[OK] 4T-RECON Installed on Termux!${NC}"
+echo -e "${GREEN}[OK] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
 echo -e "${GREEN}================================================================${NC}"
 echo ""
 echo -e "Run directly via:"

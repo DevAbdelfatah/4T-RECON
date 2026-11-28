@@ -125,8 +125,8 @@ pip install -e '.[dev]' || pip install -r requirements.txt
 chmod +x 4trecon
 
 echo -e "${GREEN}================================================================${NC}"
-echo -e "${GREEN}[✓] 4T-RECON Installation Complete on ${OS_TYPE}!${NC}"
-echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
+echo -e "${GREEN}[OK] 4T-RECON Installation Complete on ${OS_TYPE}!${NC}"
+echo -e "${GREEN}[OK] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
 echo -e "${CYAN}    Repository: https://github.com/DevAbdelfatah/4T-RECON.git${NC}"
 echo -e "${GREEN}================================================================${NC}"
 echo ""
