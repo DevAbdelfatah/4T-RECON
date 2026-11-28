@@ -1,0 +1,43 @@
+{
+  "scan_id": 1,
+  "target": "example.com",
+  "scan_type": "audit",
+  "started_at": "2026-10-15T11:00:00Z",
+  "completed_at": "2026-10-15T11:00:05Z",
+  "scanner_version": "1.0.0",
+  "programmer": "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO",
+  "scope_profile": "Defensive Assessment (Authorized)",
+  "resolved_ips": ["93.184.216.34"],
+  "dns_records": [
+    {"type": "A", "value": "93.184.216.34", "status": "present"},
+    {"type": "TXT", "value": "v=spf1 -all", "status": "present"}
+  ],
+  "tls_data": {
+    "connected": true,
+    "negotiated_protocol": "TLSv1.3",
+    "valid_until": "2027-01-15T00:00:00Z",
+    "days_until_expiration": 91,
+    "trust_verified": true
+  },
+  "http_data": {
+    "status_code": 200,
+    "https_enforced": true
+  },
+  "findings": [
+    {
+      "id": "HTTP-SERVER-DISCLOSURE",
+      "title": "Server Banner Information Disclosure",
+      "category": "HTTP / Information Disclosure",
+      "severity": "Informational",
+      "asset": "https://example.com",
+      "evidence": "Server: Apache/2.4.52",
+      "detection_method": "HTTP Response Header Inspection",
+      "remediation": "Suppress server banner",
+      "timestamp": "2026-10-15T11:00:04Z",
+      "verification_status": "Verified Observation",
+      "references": []
+    }
+  ],
+  "errors": [],
+  "limitations": []
+}

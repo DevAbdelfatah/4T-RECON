@@ -1,0 +1,22 @@
+{
+  "project_name": "4T-RECON",
+  "version": "1.0.0",
+  "author": "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO",
+  "safety": {
+    "require_authorization": true,
+    "allow_private_lab": false,
+    "max_subdomains_limit": 100,
+    "max_port_scan_count": 20,
+    "network_timeout_seconds": 6.0,
+    "http_max_response_bytes": 1048576,
+    "dns_custom_nameservers": []
+  },
+  "storage": {
+    "database_path": "4trecon.db"
+  },
+  "reporting": {
+    "default_format": "html",
+    "include_evidence": true,
+    "include_remediation": true
+  }
+}

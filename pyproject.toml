@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "4t-recon"
+version = "1.0.0"
+description = "Defensive Cybersecurity & Attack Surface Intelligence Assessment Tool"
+readme = "README.md"
+authors = [
+    { name = "ABDELFATAH ABDELHAMED - DEBO" }
+]
+license = { text = "MIT" }
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "Topic :: Security",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = [
+    "cybersecurity",
+    "reconnaissance",
+    "dns-security",
+    "tls-audit",
+    "http-headers",
+    "attack-surface",
+    "defensive-security",
+    "kali-linux"
+]
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "dnspython>=2.4.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+4trecon = "ttrecon.cli:main"
+
+[project.urls]
+"Homepage" = "https://github.com/DevAbdelfatah/4T-RECON"
+"Bug Tracker" = "https://github.com/DevAbdelfatah/4T-RECON/issues"
+"Author" = "ABDELFATAH ABDELHAMED - DEBO"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ttrecon*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
