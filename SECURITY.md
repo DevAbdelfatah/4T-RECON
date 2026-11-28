@@ -1,6 +1,6 @@
 # Security Policy — 4T-RECON
 
-**PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO**
+**PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO**
 
 ## Defensive Security Mission
 4T-RECON is designed exclusively for defensive cybersecurity auditing, authorized attack surface reconnaissance, and proactive posture assessment. It does not contain exploit payloads, credential attacks, persistence mechanisms, or denial-of-service routines.

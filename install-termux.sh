@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 4T-RECON Termux (Android) Installation Script
-# PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+# PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 # Repository: https://github.com/DevAbdelfatah/4T-RECON.git
 
 set -euo pipefail
@@ -12,7 +12,7 @@ NC='\033[0m'
 
 echo -e "${CYAN}================================================================${NC}"
 echo -e "${CYAN}          4T-RECON — Termux (Android) Setup Script              ${NC}"
-echo -e "${YELLOW}           PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO         ${NC}"
+echo -e "${YELLOW}           PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO         ${NC}"
 echo -e "${CYAN}       Repository: https://github.com/DevAbdelfatah/4T-RECON    ${NC}"
 echo -e "${CYAN}================================================================${NC}"
 
@@ -30,7 +30,7 @@ chmod +x 4trecon
 
 echo -e "${GREEN}================================================================${NC}"
 echo -e "${GREEN}[✓] 4T-RECON Installed on Termux!${NC}"
-echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO${NC}"
+echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
 echo -e "${GREEN}================================================================${NC}"
 echo ""
 echo -e "Run directly via:"

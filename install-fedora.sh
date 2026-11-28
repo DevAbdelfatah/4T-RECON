@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 4T-RECON Fedora / RHEL / CentOS / Rocky Linux Installation Script
-# PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+# PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 # Repository: https://github.com/DevAbdelfatah/4T-RECON.git
 
 set -euo pipefail
@@ -12,7 +12,7 @@ NC='\033[0m'
 
 echo -e "${CYAN}================================================================${NC}"
 echo -e "${CYAN}      4T-RECON — Fedora / RHEL / Rocky Linux Setup Script       ${NC}"
-echo -e "${YELLOW}           PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO         ${NC}"
+echo -e "${YELLOW}           PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO         ${NC}"
 echo -e "${CYAN}       Repository: https://github.com/DevAbdelfatah/4T-RECON    ${NC}"
 echo -e "${CYAN}================================================================${NC}"
 
@@ -35,7 +35,7 @@ chmod +x 4trecon
 
 echo -e "${GREEN}================================================================${NC}"
 echo -e "${GREEN}[✓] 4T-RECON successfully installed on Fedora/RHEL!${NC}"
-echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO${NC}"
+echo -e "${GREEN}[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
 echo -e "${GREEN}================================================================${NC}"
 echo -e "Activate anytime with: ${CYAN}source ${VENV_DIR}/bin/activate${NC}"
 echo -e "Then run: ${CYAN}4trecon --version${NC}"

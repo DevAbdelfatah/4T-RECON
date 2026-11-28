@@ -1,6 +1,6 @@
 """
 Unit Tests for DNS Reconnaissance and Email Security Analysis.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import unittest

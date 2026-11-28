@@ -1,7 +1,7 @@
 {
   "project_name": "4T-RECON",
   "version": "1.0.0",
-  "author": "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO",
+  "author": "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO",
   "safety": {
     "require_authorization": true,
     "allow_private_lab": false,

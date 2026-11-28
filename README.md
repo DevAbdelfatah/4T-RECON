@@ -11,7 +11,7 @@
 
 **Defensive Cybersecurity / Attack Surface Intelligence / Security Assessment**
 
-**PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO**
+**PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO**
 
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -321,7 +321,7 @@ OK (32/32 tests passed, 0 failures, 0 errors)
 
 ```
 ================================================================
-          PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+          PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
          GitHub: https://github.com/DevAbdelfatah/4T-RECON
 ================================================================
 ```

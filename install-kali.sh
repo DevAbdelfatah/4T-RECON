@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 4T-RECON Installation Script for Kali Linux & Debian-based Systems
-# PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+# PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 
 set -euo pipefail
 
@@ -12,7 +12,7 @@ NC='\033[0m' # No Color
 
 echo -e "${CYAN}================================================================${NC}"
 echo -e "${CYAN}          4T-RECON — Attack Surface Intelligence Setup         ${NC}"
-echo -e "${CYAN}      PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO             ${NC}"
+echo -e "${CYAN}      PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO             ${NC}"
 echo -e "${CYAN}       Repository: https://github.com/DevAbdelfatah/4T-RECON    ${NC}"
 echo -e "${CYAN}================================================================${NC}"
 
@@ -56,7 +56,7 @@ pip install -e '.[dev]'
 
 echo -e "${GREEN}================================================================${NC}"
 echo -e "${GREEN}[+] 4T-RECON successfully installed!${NC}"
-echo -e "${GREEN}[+] PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO${NC}"
+echo -e "${GREEN}[+] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO${NC}"
 echo -e "${GREEN}================================================================${NC}"
 echo ""
 echo -e "To activate the environment anytime, run:"

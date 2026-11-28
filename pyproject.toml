@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Defensive Cybersecurity & Attack Surface Intelligence Assessment Tool"
 readme = "README.md"
 authors = [
-    { name = "ABDELFATAH ABDELHAMED - DEBO" }
+    { name = "ABDELFATTAH ABDELHAMED - DEBO" }
 ]
 license = { text = "MIT" }
 classifiers = [
@@ -53,7 +53,7 @@ dev = [
 [project.urls]
 "Homepage" = "https://github.com/DevAbdelfatah/4T-RECON"
 "Bug Tracker" = "https://github.com/DevAbdelfatah/4T-RECON/issues"
-"Author" = "ABDELFATAH ABDELHAMED - DEBO"
+"Author" = "ABDELFATTAH ABDELHAMED - DEBO"
 
 [tool.ruff]
 line-length = 100

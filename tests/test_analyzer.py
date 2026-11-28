@@ -1,6 +1,6 @@
 """
 Unit Tests for Risk Analysis Engine.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import unittest

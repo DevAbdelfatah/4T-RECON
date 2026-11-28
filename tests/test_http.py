@@ -1,6 +1,6 @@
 """
 Unit Tests for HTTP Security Header Auditor.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import unittest

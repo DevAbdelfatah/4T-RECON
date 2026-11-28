@@ -1,11 +1,11 @@
 @echo off
 REM 4T-RECON Windows CMD Installer
-REM PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+REM PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 REM Repository: https://github.com/DevAbdelfatah/4T-RECON.git
 
 echo ================================================================
 echo          4T-RECON -- Windows Batch Setup Script
-echo            PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+echo            PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 echo        Repository: https://github.com/DevAbdelfatah/4T-RECON
 echo ================================================================
 
@@ -31,7 +31,7 @@ python -m pip install -e .[dev]
 
 echo ================================================================
 echo [✓] 4T-RECON installed successfully!
-echo [✓] PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+echo [✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 echo ================================================================
 echo.
 echo Run:

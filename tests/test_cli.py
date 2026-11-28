@@ -1,6 +1,6 @@
 """
 Unit Tests for Command Line Interface Arguments and Exit Codes.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 import subprocess
@@ -17,7 +17,7 @@ class TestCliInterface(unittest.TestCase):
         )
         self.assertEqual(res.returncode, 0)
         self.assertIn("4T-RECON", res.stdout)
-        self.assertIn("ABDELFATAH ABDELHAMED - DEBO", res.stdout)
+        self.assertIn("ABDELFATTAH ABDELHAMED - DEBO", res.stdout)
 
     def test_cli_about_output(self):
         res = subprocess.run(
@@ -26,7 +26,7 @@ class TestCliInterface(unittest.TestCase):
             text=True,
         )
         self.assertEqual(res.returncode, 0)
-        self.assertIn("ABDELFATAH ABDELHAMED - DEBO", res.stdout)
+        self.assertIn("ABDELFATTAH ABDELHAMED - DEBO", res.stdout)
         self.assertIn("DEFENSIVE SCOPE & CAPABILITIES", res.stdout)
 
     def test_cli_doctor_runs_cleanly(self):

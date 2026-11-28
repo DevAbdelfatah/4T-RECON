@@ -1,10 +1,10 @@
 # 4T-RECON Windows PowerShell Installation Script
-# PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+# PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 # Repository: https://github.com/DevAbdelfatah/4T-RECON.git
 
 Write-Host "================================================================" -ForegroundColor Cyan
 Write-Host "         4T-RECON — Windows PowerShell Setup Script             " -ForegroundColor Cyan
-Write-Host "           PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO         " -ForegroundColor Yellow
+Write-Host "           PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO         " -ForegroundColor Yellow
 Write-Host "       Repository: https://github.com/DevAbdelfatah/4T-RECON    " -ForegroundColor Cyan
 Write-Host "================================================================" -ForegroundColor Cyan
 
@@ -35,7 +35,7 @@ Write-Host "[*] Upgrading pip and installing dependencies..." -ForegroundColor Y
 
 Write-Host "================================================================" -ForegroundColor Green
 Write-Host "[✓] 4T-RECON Successfully Installed on Windows!" -ForegroundColor Green
-Write-Host "[✓] PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO" -ForegroundColor Green
+Write-Host "[✓] PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO" -ForegroundColor Green
 Write-Host "================================================================" -ForegroundColor Green
 Write-Host ""
 Write-Host "To activate the environment:" -ForegroundColor Cyan
