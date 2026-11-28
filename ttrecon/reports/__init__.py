@@ -1,6 +1,6 @@
 """
 Reports package for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 from .html import generate_html_report

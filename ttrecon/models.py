@@ -1,6 +1,6 @@
 """
 Data Models and Structured Schemas for 4T-RECON.
-PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO
+PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO
 """
 
 from dataclasses import asdict, dataclass, field
@@ -106,7 +106,7 @@ class ScanResult:
     )
     completed_at: str | None = None
     scanner_version: str = "1.0.0"
-    programmer: str = "PROGRAMMER BY : ABDELFATAH ABDELHAMED - DEBO"
+    programmer: str = "PROGRAMMER BY : ABDELFATTAH ABDELHAMED - DEBO"
     scope_profile: str = "Defensive Assessment (Authorized)"
     resolved_ips: list[str] = field(default_factory=list)
     dns_records: list[dict[str, Any]] = field(default_factory=list)
